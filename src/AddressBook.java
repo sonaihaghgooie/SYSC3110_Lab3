@@ -22,6 +22,9 @@ public class AddressBook {
 
     public static void main(String[] args) {
         System.out.println("Address Book");
-
+        BuddyInfo buddyInfo = new BuddyInfo("Kynaat", "417 blahblah", "6136789815");
+        AddressBook addressBook = new AddressBook();
+        addressBook.addBuddyInfo(buddyInfo);
+        addressBook.removeBuddy(0);
     }
 }
