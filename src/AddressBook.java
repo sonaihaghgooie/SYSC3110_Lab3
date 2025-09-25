@@ -20,8 +20,12 @@ public class AddressBook {
         return null;
     }
 
+    public ArrayList<BuddyInfo> getBuddyInfos() {
+        return buddyInfos;
+    }
+
     public static void main(String[] args) {
-        BuddyInfo buddyInfo = new BuddyInfo("Mynaat", "418 blahblah", "6136789816");
+        BuddyInfo buddyInfo = new BuddyInfo("Sonai", "418 blahblah", "6136789816");
         AddressBook addressBook = new AddressBook();
         addressBook.addBuddyInfo(buddyInfo);
         addressBook.removeBuddy(0);
