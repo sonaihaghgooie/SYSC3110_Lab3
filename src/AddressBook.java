@@ -4,7 +4,7 @@ public class AddressBook {
     private ArrayList<BuddyInfo> buddyInfos;
 
     public AddressBook() {
-        buddyInfos = new ArrayList<>();
+        this.buddyInfos = new ArrayList<>();
     }
 
     public void addBuddyInfo(BuddyInfo buddy) {
@@ -21,10 +21,10 @@ public class AddressBook {
     }
 
     public static void main(String[] args) {
-        System.out.println("Address Book");
-        BuddyInfo buddyInfo = new BuddyInfo("Kynaat", "417 blahblah", "6136789815");
+        BuddyInfo buddyInfo = new BuddyInfo("Mynaat", "417 blahblah", "6136789815");
         AddressBook addressBook = new AddressBook();
         addressBook.addBuddyInfo(buddyInfo);
         addressBook.removeBuddy(0);
+        System.out.println("Address Book");
     }
 }
